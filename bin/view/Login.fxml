@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefHeight="550.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginController">
+   <children>
+      <AnchorPane fx:id="main_form" prefHeight="550.0" prefWidth="800.0">
+         <children>
+            <!-- Partie gauche -->
+            <AnchorPane prefHeight="550.0" prefWidth="400.0" styleClass="left-form" stylesheets="@DesignLogin.css">
+               <children>
+                  <ImageView fitHeight="395.0" fitWidth="331.0" layoutX="35.0" layoutY="110.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../Downloads/Yellow%20Online%20Shop%20%20Logo%20(1).jpg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+
+            <!-- Partie droite -->
+            <AnchorPane layoutX="400.0" prefHeight="550.0" prefWidth="400.0" styleClass="right-form" stylesheets="@DesignLogin.css">
+               <children>
+                  <Label layoutX="127.0" layoutY="183.0" text="Welcome Back !" textFill="#0d474b">
+                     <font>
+                        <Font name="Tahoma" size="22.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="username" layoutX="51.0" layoutY="241.0" onAction="#login" prefHeight="54.0" prefWidth="322.0" promptText="Username" styleClass="search" stylesheets="@DesignDashboard.css" />
+                  <PasswordField fx:id="password" layoutX="51.0" layoutY="308.0" prefHeight="54.0" prefWidth="322.0" promptText="Password" styleClass="search" stylesheets="@DesignDashboard.css" />
+                  <Button fx:id="login" layoutX="51.0" layoutY="396.0" onAction="#login" prefHeight="54.0" prefWidth="322.0" styleClass="load-button" stylesheets="@DesignDashboard.css" text="Login">
+                     <font>
+                        <Font name="System Bold" size="23.0" />
+                     </font>
+                  </Button>
+                  <ImageView fitHeight="85.0" fitWidth="89.0" layoutX="157.0" layoutY="87.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../Downloads/icons8-user-90.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="28.0" fitWidth="25.0" layoutX="53.0" layoutY="255.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../Downloads/icons8-user-48.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="53.0" layoutY="321.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../Downloads/icons8-password-48%20(1).png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

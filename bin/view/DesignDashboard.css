@@ -1,0 +1,403 @@
+.nav-form{
+	-fx-background-color: linear-gradient(
+		to bottom right , #188ba7, #306090
+	);
+}
+
+.nav-btn{
+	-fx-background-color:transparent;
+	-fx-cursor:hand;
+	-fx-text-fill:#fff;
+	-fx-font-size:15px;
+	-fx-font-family:"Arial";
+	-fx-alignment:CENTER-LEFT;
+}
+
+.logout{
+	-fx-background-color:#eff1f7;
+	-fx-background-radius:10px;
+	-fx-cursor:hand;
+}
+
+.logout:hover{
+	-fx-background-color:#bad8df;
+}
+
+.white-bg{
+	-fx-background-color:#fff;
+	-fx-background-radius:8px;
+}
+
+.card {
+    -fx-background-radius: 5px;
+    -fx-background-color: linear-gradient(to right, #188ba7, #3c6382);
+}
+
+.search{
+	-fx-background-color:transparent;
+	-fx-border-color:linear-gradient(to bottom right, #2d658c, #2ca772);
+	-fx-border-width:.8px;
+	-fx-border-radius:8px;
+	-fx-font-family:"Tahoma";
+	-fx-font-size: 16px;
+	-fx-padding:0px 0px 0px 30px;	
+}
+
+.search:focused{
+	-fx-border-width:1.8px;	
+}
+
+.table-view{
+	-fx-background-color:transparent;
+	-fx-padding:0px;
+	-fx-border-color:linear-gradient(to bottom right, #2d658c, #2ca772);
+	-fx-border-width:2px;
+	-fx-border-radius:8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom right, #188ba7, #306090);
+    -fx-background-radius: 8px 8px 0px 0px;
+}
+
+
+.table-view .column-header, .filter{
+	-fx-background-color:transparent;
+	-fx-size:40px;
+}
+
+.table-view .table-column{
+	-fx-alignment: CENTER;	
+}
+
+.table-view .column-header .label{
+	-fx-text-fill:#fff;
+	-fx-font-family:"Arial";
+}
+
+.shadow{
+	-fx-effect:dropshadow(three-pass-box, rgba(0,0,0,0.5), 6,0,0,0);
+}
+
+.analyze-button {
+    -fx-background-color: linear-gradient(to right, #188ba7, #3c6382);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 6, 0, 0, 2);
+}
+
+.analyze-button:hover {
+    -fx-background-color: linear-gradient(to right, #3c6382, #188ba7);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 0, 4);
+}
+.save-button {
+    -fx-background-color: linear-gradient(to right, #145374, #5588a3);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 4, 0, 0, 2);
+}
+
+.save-button:hover {
+    -fx-background-color: linear-gradient(to right, #5588a3, #145374);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 7, 0, 0, 4);
+}
+.anomalie-card {
+    -fx-background-radius: 5px;
+    -fx-background-color: linear-gradient(to right, #ff6f61, #d64545);
+}
+
+.load-button {
+    -fx-background-color: linear-gradient(to right, #188ba7, #3c6382);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+}
+
+.load-button:hover {
+    -fx-background-color: linear-gradient(to right, #3c6382, #188ba7);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 7, 0, 0, 4);
+}
+.combo-box {
+    -fx-background-color: linear-gradient(to right, #4A5568, #5D6D7E);
+    -fx-border-color: #3a4454;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12 6 12;  /* padding légèrement augmenté */
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 2, 0, 0, 1);
+    -fx-cursor: hand;
+
+}
+
+.combo-box:hover {
+    -fx-background-color:  #4A5568;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.25), 4, 0, 0, 2);
+}
+
+/* Style pour le champ de texte à l'intérieur du combobox */
+.combo-box .list-cell:filled:selected {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+	-fx-font-size: 12px;
+    -fx-font-weight: bold;
+	-fx-padding: 0 5 0 0;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 5 0 0;
+}
+
+.combo-box .arrow {
+    -fx-background-color: white;
+    -fx-shape: "M0,0 L5,5 L10,0 Z"; /* triangle légèrement plus large */
+    -fx-scale-x: 0.8;
+    -fx-scale-y: 0.8;
+}
+
+/* Animation subtile pour la flèche au survol */
+.combo-box:hover .arrow {
+    
+    -fx-scale-x: 0.9;
+    -fx-scale-y: 0.9;
+}
+
+/* Style pour les cellules du popup */
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 12, 0, 0, 5);
+    -fx-padding: 2;
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #4A5568;
+    -fx-font-size: 13px;
+    -fx-padding: 10 15 10 15;  /* padding augmenté pour plus d'espace */
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-cursor: hand;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: linear-gradient(to right, #EDF2F7, #E2E8F0);
+    -fx-text-fill: #2D3748;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 2, 0, 0, 1);
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: linear-gradient(to right, #E2E8F0, #CBD5E0);
+    -fx-text-fill: #4A5568;
+    -fx-font-weight: bold;
+}
+
+.combo-box .list-view {
+    -fx-background-radius: 0 0 8 8;
+    -fx-translate-y: 2;  /* ajustement pour éviter un écart entre le combo et la liste */
+}
+.date-picker {
+    -fx-background-color: #4A5568;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-padding: 5;
+}
+
+/* Animation au survol */
+.date-picker:hover {
+    -fx-background-color:#4A5568;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 12, 0, 0, 6);
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 0 8 8 0;
+    -fx-padding: 2 6;
+}
+
+.date-picker .arrow-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+}
+
+.date-picker .arrow {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-padding: 3;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.2), 2, 0, 0, 0);
+}
+
+.date-picker .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 0 5;
+}
+
+.date-picker .text-field:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 5;
+}
+
+.date-picker .text-field:prompt-text-visible {
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.8);
+}
+
+/* Style du popup du calendrier */
+.date-picker-popup {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 15, 0, 0, 5);
+    -fx-background-radius: 8;
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #4A5568;
+    -fx-padding: 10 5;
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup .spinner .button {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 50%;
+    -fx-padding: 5;
+}
+
+.date-picker-popup .spinner .button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+}
+
+.date-picker-popup .spinner .button .left-arrow,
+.date-picker-popup .spinner .button .right-arrow {
+    -fx-background-color: white;
+}
+
+.date-picker-popup .calendar-grid {
+    -fx-background-color: white;
+    -fx-padding: 5;
+}
+
+.date-picker-popup .day-name-cell {
+    -fx-font-weight: bold;
+    -fx-text-fill: #3c6382;
+    -fx-padding: 5;
+}
+
+.date-picker-popup .week-number-cell {
+    -fx-text-fill: #888888;
+    -fx-font-size: 10px;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-radius: 20;
+    -fx-padding: 5;
+    -fx-border-width: 0;
+    -fx-alignment: center;
+    -fx-font-size: 11px;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #e6f7fa;
+    -fx-cursor: hand;
+}
+
+.date-picker-popup .day-cell:focused {
+    -fx-background-color: rgba(24, 139, 167, 0.2);
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: #188ba7;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+
+.date-picker-popup .today {
+    -fx-border-color: #188ba7;
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+}
+
+/* Boutons en bas du calendrier */
+.date-picker-popup > * > .today-button,
+.date-picker-popup > * > .clear-button {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #3c6382;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+
+.date-picker-popup > * > .today-button:hover,
+.date-picker-popup > * > .clear-button:hover {
+    -fx-background-color: #e0e0e0;
+}
+.filter-button {
+    -fx-background-color: linear-gradient(to right, #f39c12, #e67e22);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+}
+
+.filter-button:hover {
+    -fx-background-color: linear-gradient(to right, #e67e22, #f39c12);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 7, 0, 0, 4);
+}
+
+
+
+
+.hyperlink {
+    -fx-text-fill: white;
+    -fx-underline: false;
+    -fx-font-weight: bold;
+    -fx-font-size: 10px;
+    -fx-background-color: transparent;
+    -fx-padding: 5 10 5 10;
+    -fx-border-color: transparent;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #ffcc00; /* couleur dorée au survol */
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+
+
+#myHyperlink {
+    -fx-text-fill: #0077cc; /* Couleur du texte (bleu) */
+    -fx-font-size: 10px; /* Taille de la police */
+    -fx-font-family: "Arial", sans-serif; /* Police */
+    -fx-underline: false; /* Texte souligné */
+}
+
+#myHyperlink:hover {
+    -fx-text-fill: #ffcc00; /* Changer la couleur du texte au survol */
+}

@@ -1,0 +1,12 @@
+ID,SaleDate,Product,Category,Quantity,Unit Price,Total
+19,2025-05-07,Scanner,Bureau,3,2300.00,6900.00
+20,2025-05-09,Purificateur d'air,Maison,2,2100.00,4200.00
+29,2025-05-13,Crème hydratante,Beauté,2,8.99,17.98
+57,2025-05-13,Huile 1L,Alimentation,3,7.90,23.70
+58,2025-05-13,Ballon,Sport,1,100.00,100.00
+59,2025-05-14,Sauce,Alimentation,1,20.50,20.50
+298,2025-05-14,Riz,Alimentation,1,25.00,25.00
+299,2025-05-14,Chargeur,Électronique,1,59.99,59.99
+300,2025-05-14,Tablette,Electronique,1,3000.00,3000.00
+313,2025-05-07,Scanner,Bureau,1,2300.00,2300.00
+314,2025-05-09,Purificateur d'air,Maison,2,2100.00,4200.00
